@@ -35,6 +35,8 @@ register_provider(
             "zai-glm-5-3-flash-vibe-free",
             "deepseek-v4-1-flash-1017",
             "zai-glm-5-4",
+            "mistral-5-0-flash",
+            "mistral-5-0-nano",
         ),
         base_url="process://mistral-vibe-structured",
     )
